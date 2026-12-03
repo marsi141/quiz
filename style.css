@@ -42,7 +42,7 @@ nav button{
     width: 40%;
     background-color: #F8F8F8;
     border-radius: 10px;
-    padding: 10px;
+    padding: 15px;
 }
 #hero-content h1{
     font-size: 55px;
@@ -71,4 +71,44 @@ nav button{
     font-size: 18px;
     line-height:1.5;
     color: #64748b;
+}
+#cat-all{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: 50px;
+    gap: 20px; 
+    font-size: 25px;
+    
+}
+#categories{
+    margin-left: 60px;
+    border:solid 1px #e2e8f0;
+    padding:20px;
+}
+
+.options{
+    border:solid 1px #e2e8f0;
+    border-radius: 10px;
+    padding: 40px;
+}
+.options:hover{
+    border:solid 1px #e89a9a;
+}
+#categories h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+#leaderboard{
+    margin-left: 60px;
+    margin-top: 50px;
+    border:solid 1px #e2e8f0;
+    padding: 20px;
+}
+.name{
+    border:solid 1px #e2e8f0;
+    border-radius:10px;
+    padding: 20px;
+}
+.name:hover{
+    border:solid 1px #e89a9a;   
 }
