@@ -20,6 +20,10 @@ categories.forEach(category =>{
             document.getElementById("history-activities").style.display="block";
             document.getElementById("main-content").style.display="none";
          }
+         else if(category.dataset.category ==="Geography"){
+            document.getElementById("geography-all").style.display="block";
+            document.getElementById("main-content").style.display="none";
+         }
 });     
 });
 

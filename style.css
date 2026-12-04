@@ -244,3 +244,40 @@ button:hover{
     grid-template-columns: repeat(2,1fr);
     gap: 20px;
 }
+#geography-all{
+    display: none;
+    padding: 60px;
+}
+#geography-heading{
+    border: solid;
+    border-color: #D1D5DB;
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 1.3em;
+}
+#geography-Heading{
+    text-align: center;
+    font-size: 1.2em;
+}
+#geography-options{
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+     gap: 25px;
+}
+.card-icon{
+    border: solid;
+    border-color: #E2E8F0;
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 1.2em;
+    background-color: #F8FAFC;
+   
+}
+.card-icon:hover{
+    cursor: pointer;
+    background-color: #F1F5F9;
+}
+#geography-all{
+    background-color: #F9FAFB;
+}
