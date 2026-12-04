@@ -15,6 +15,11 @@ categories.forEach(category =>{
                 document.getElementById("science-activities").style.display="block";
                  document.getElementById("main-content").style.display="none";
          }
+         else if(category.dataset.category ==="History"){
+
+            document.getElementById("history-activities").style.display="block";
+            document.getElementById("main-content").style.display="none";
+         }
 });     
 });
 

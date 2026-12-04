@@ -151,7 +151,7 @@ button:hover{
      border-radius: 15px;
 }
 #science-activities{
-     padding: 60px;
+     padding: 80px;
      background-color:#F9FAFB;
      color:#111827;
 }
@@ -189,4 +189,58 @@ button:hover{
 }
 #scienceHeading{
     font-size: 1.5em;
+}
+#sciencePlay{
+    display: block;
+    background-color: #2563EB;
+    color: #ffffff;
+    font-size: 1.5em;
+    width:100%;
+    height: 60px;
+
+}
+#sciencePlay:hover{
+    background-color: #1D4ED8;
+}
+#history-activities{
+    display: none;
+    
+    
+}
+
+#history-all{
+    display: flex;
+    padding: 80px;
+    justify-content: space-between;
+}
+.history-buttons{
+    background-color: white;
+    color: black;
+    padding: 8px 20px;
+    border-radius: 15px;
+    width: 100px;
+
+}
+.history-buttons:hover{
+    background-color: #6B7280;
+    cursor: pointer;
+}
+
+#history-heading{
+    font-size: 1.5em;
+}
+#history-options{
+    border-radius: 12px;
+    width:90%;
+    padding: 10px;
+    justify-content: space-between;
+    height: 250px;
+    font-size: 2rem;
+    
+}
+#history-option{
+    padding: 60px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
 }
