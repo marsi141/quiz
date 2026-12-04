@@ -24,6 +24,11 @@ categories.forEach(category =>{
             document.getElementById("geography-all").style.display="block";
             document.getElementById("main-content").style.display="none";
          }
+         else if(category.dataset.category ==="Sports"){
+            document.getElementById("sports-all").style.display="block";
+            document.getElementById("main-content").style.display="none";
+         }
+
 });     
 });
 

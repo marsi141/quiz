@@ -163,6 +163,7 @@ button:hover{
     padding:4px 10px;
     font-size: 1.2em;
     border-radius: 10px;
+    transition: transform 0.3s ease;
     
 
 }
@@ -171,6 +172,7 @@ button:hover{
     border-color: #D1D5DB;
     color: #111827;
     cursor: pointer;
+    transform:translateY(-4px);
 }
 #science-difficulty{
     display: flex;
@@ -187,6 +189,7 @@ button:hover{
    
 
 }
+
 #scienceHeading{
     font-size: 1.5em;
 }
@@ -219,11 +222,13 @@ button:hover{
     padding: 8px 20px;
     border-radius: 15px;
     width: 100px;
+    transition: transform 0.3s ease;
 
 }
 .history-buttons:hover{
     background-color: #6B7280;
     cursor: pointer;
+    transform:translateY(-7px);
 }
 
 #history-heading{
@@ -264,6 +269,7 @@ button:hover{
     display: grid;
     grid-template-columns: repeat(2,1fr);
      gap: 25px;
+     
 }
 .card-icon{
     border: solid;
@@ -272,12 +278,40 @@ button:hover{
     border-radius: 20px;
     font-size: 1.2em;
     background-color: #F8FAFC;
+    transition: transform 0.3s ease;
    
 }
 .card-icon:hover{
     cursor: pointer;
     background-color: #F1F5F9;
+    transform:translateY(-4px);
 }
 #geography-all{
     background-color: #F9FAFB;
+}
+#sports-all{
+    display: none;
+    padding: 60px;
+}
+#sports-heading{
+    text-align: center;
+    font-size: 1.5em;
+}
+#sports-main{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.sports-option{
+    border: solid;
+    border-color: #D1D5DB;
+    padding: 20px;
+        height: 200px;
+        font-size: 1.5em;
+        border-radius: 15px;
+        transition: transform 0.3s ease;
+}
+.sports-option:hover{
+    cursor: pointer;
+    transform:translateY(-6px);
 }
