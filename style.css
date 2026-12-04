@@ -136,3 +136,57 @@ button{
 button:hover{
     background-color: #254BC1;
 }
+#science-activities{
+    display:none;
+}
+#scienceHeading{
+    justify-content: center;
+}
+#scienceOptions{
+
+    border: solid  ;
+    border-color: #E5E7EB;
+     padding:20px;
+     background-color:#ffffff;
+     border-radius: 15px;
+}
+#science-activities{
+     padding: 60px;
+     background-color:#F9FAFB;
+     color:#111827;
+}
+
+.scienceBtn{
+    background-color: #ffffff;
+    border-color: #E5E7EB;
+    color: #6B7280;
+    padding:4px 10px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    
+
+}
+.scienceBtn:hover{
+    background-color: #F3F4F6;
+    border-color: #D1D5DB;
+    color: #111827;
+    cursor: pointer;
+}
+#science-difficulty{
+    display: flex;
+    justify-content: space-between;
+    width
+}
+#scienceNumber{
+ display: flex;
+ justify-content: space-between ;   
+}
+#ScienceBtn{
+   
+    width: 100%;
+   
+
+}
+#scienceHeading{
+    font-size: 1.5em;
+}

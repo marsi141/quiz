@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div id="main-content">
 <nav>
     <h2>Trivia Verse</h2>
     <div id="navBtn"> 
@@ -42,14 +42,14 @@
         <h1>Browse Categories</h1>
         <div id="cat-all">
            
-                <h3 class="options">Science</h3>
+                <h3 class="options" data-category="Science"> 🧪 Science</h3>
                 
-                <h3 class="options">History</h3>
-                <h3 class="options">Geography</h3>
+                <h3 class="options" data-category="History"> 🏛️ History</h3>
+                <h3 class="options" data-category="Geography"> 🌍 Geography</h3>
             
-                <h3 class="options">Technology</h3>
-                <h3 class="options">Sports</h3>
-                <h3 class="options">Ball knowledge</h3>
+                <h3 class="options" data-category="Technology"> 💻 Technology</h3>
+                <h3 class="options" data-category="Sports"> 🏀 Sports</h3>
+                <h3 class="options" data-category="Ball Knowledge">  Ball knowledge</h3>
             
         </div>
     </section>
@@ -57,9 +57,9 @@
 
 <section id="leaderboard"> 
     <h1>Top scores</h1><br>
-    <p class="name">Alex</p><br>
-    <p class="name">John</p><br>
-    <p class="name">Mary</p><br>
+    <p class="name">🥇 Alex</p><br>
+    <p class="name">🥈 John</p><br>
+    <p class="name">🥉 Mary</p><br>
 
 
 
@@ -69,11 +69,42 @@
 
 
 
+</div>
+
+<br><br>
 
 
+    <section id="science-activities">
+<div id="scienceHeading">
+<h1 id="scienceH1">Science Quiz</h1><br>
+<h4 id="scienceH4">Test your understanding of Physics, Chemistry, Biology, Space, and Earth Science</h4><br>
+</div>
+        <div id="scienceOptions">
+<div id="scienceSub-topic">
+<h2>Science Topics</h2><br>
+    <button class="scienceBtn">All Science</button>
+    <button class="scienceBtn">Physics & Space   </button>
+    <button class="scienceBtn">Biology & Nature</button>
+    <button class="scienceBtn">Chemistry & Earth</button>
 
+</div>
+<br><br>
+<h2>Difficulty Level</h2><br>
+<div id="science-difficulty">
 
-
+    
+    <button class="scienceBtn" id="ScienceBtn">Easy</button>
+    <button class="scienceBtn" id="ScienceBtn">Medium</button>
+    <button class="scienceBtn" id="ScienceBtn">Hard</button>
+</div><br><br>
+<h2>Number Of Questions</h2><br>
+<div id="scienceNumber">
+    
+    <button class="scienceBtn" id="ScienceBtn">5 Questions</button>
+    <button class="scienceBtn" id="ScienceBtn">10 Questions</button>
+</div>
+</div>
+    </section>
 
 
 
