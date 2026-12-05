@@ -315,3 +315,79 @@ button:hover{
     cursor: pointer;
     transform:translateY(-6px);
 }
+#media-all{
+    display: none;
+    padding: 60px;
+    
+}
+#media-heading{
+    text-align: center;
+    font-size: 1.5em;
+}
+#media-main{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.media-options{
+    border: solid;
+    border-color: #D1D5DB;
+    border-radius: 15px;
+    padding: 20px;
+    height: 200px;
+    font-size: 1.3em;
+    transition: transform 0.3s ease;
+}
+.media-options:hover{
+    cursor: pointer;
+    transform:translateY(-4px);
+
+}
+#quiz-box{
+    display: none;
+}
+
+.scienceBtn.active{
+    background-color: #4f46e5;
+    color: #ffffff;
+   
+}
+.quiz-option{
+    display: block;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin: 10px;
+    width: 15%;
+}
+.quiz-option.correct{
+    background-color: #22c55e;
+    color: #ffffff;
+}
+.quiz-option.wrong{
+    background-color: #ef4444;
+    color: white;
+}
+#quiz-question-all{
+    padding: 60px;
+    border: solid;
+    border-color: #6B7280;
+    border-radius: 15px;
+    
+    }
+    #quiz-next,#quiz-again,#quiz-back{
+        padding: 10px 15px;
+        width: 15%;
+    }
+    
+    #quiz-feedback{
+        
+        font-size: 1.5em;
+        
+    }
+#quiz-question{
+    font-size: 2em;
+}
+#quiz-end{
+
+    display: none;
+}
