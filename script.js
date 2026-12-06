@@ -543,44 +543,104 @@
    { name: "Slavia Prague", logo: "logos/slavia-prague.png", tier: 3, aliases: ["slavia praha", "slavia"] }
 ];
 
-     clubs.forEach(function(c){
-      const img=new Image();
-      img.onerror=function(){ console.log("MISSING",c.logo);};
-      img.src=c.logo;
-     });
+    
 
 
-     const startBtn=document.querySelector(".club-ui-start");
-     let clubList=[];
-     const modes={
-      easy: {tiers:[1]},
-      hard: {tiers:[1,2]},
-      impossible: {tiers:[2,3]}
-     };
+         const startBtn=document.querySelector(".club-ui-start");
+         let clubList=[];
+         const modes={
+            easy: {tiers:[1], blur:0},
+            hard: {tiers:[1,2],blur:8},
+            impossible: {tiers:[2,3],blur:12}
+         };
 
-     startBtn.addEventListener("click",function(){
-      clubList=clubs.filter(function(c){
+         startBtn.addEventListener("click",function(){
+            clubList=clubs.filter(function(c){
 
-         return modes[currentMode].tiers.includes(c.tier);
-
-      });
+               return modes[currentMode].tiers.includes(c.tier);
+               
+            });
 
       document.getElementById("club-ui-heading").style.display="none";
       document.getElementById("club-ui-difficulty").style.display="none";
       document.getElementById("club-ui-start").style.display="none";
       document.getElementById("club-game").style.display="block";
+      document.getElementById("club-type").style.display="block";
+
+      clubList=shuffle(clubList);
+               round=0;
+               clubScore=0;
+               newClubRound();
      });
 
-     function shuffle(list){
+     
+     let round=0;
+     let clubScore=0;
+     let currentClub=null;
 
-      let i;
-      for(i=list.length-1;i>0;i--){
-         const j=Math.floor(Math.random()*(i+1));
-         const temp = list[i];
-         list[i]=list[j];
-         list[j]=temp;
-      }
-      return list;
-     }
+     const logoImg = document.getElementById("club-logo");
+     const optionsBox=document.getElementById("club-options");
+     const roundEl=document.getElementById("club-round");
+     const scoreEl2=document.getElementById("club-score");
+     
+function newClubRound(){
+   clubLocked=false;
+   feedback.textContent="";
+   currentClub=clubList[round];
+   round++;
+   roundEl.textContent= "Round "+ round +"/10";
+   logoImg.src=currentClub.logo;
+   logoImg.style.filter="blur("+modes[currentMode].blur+"px)";
+   clubInput.value="";
+   clubInput.focus();
+   
+}
+const clubInput=document.getElementById("club-input");
+const clubSubmitBtn=document.getElementById("club-submit");
 
+let clubLocked=false;
+const feedback=document.getElementById("club-feedback");
 
+function cleanText(text){
+   return text.toLowerCase().trim();
+}
+
+function checkClubAnswer(){
+   if (clubLocked) return;
+   const typed=cleanText(clubInput.value);
+   if(typed==="") return;
+
+   clubLocked=true;
+   logoImg.style.filter="blur(0px)";
+   const accepted=[cleanText(currentClub.name)].concat(currentClub.aliases);
+   if (accepted.includes(typed)){
+      clubScore+=1;
+      feedback.textContent="Correct! "
+   }
+   else {
+      feedback.textContent="Wrong! It was "+currentClub.name;
+   }
+   scoreEl2.textContent="Score: "+clubScore;
+   setTimeout(nextClubRound,2000);
+}
+
+clubSubmitBtn.addEventListener("click", checkClubAnswer);
+clubInput.addEventListener("keydown", function(e){
+   if(e.key==="Enter") checkClubAnswer();
+});
+const totalRounds=10;
+
+function nextClubRound(){
+   if (round>=totalRounds){
+      endClubGame();
+   }
+   else{
+      newClubRound();
+   }
+}
+
+function endClubGame(){
+   roundEl.textContent="Game Over!";
+   feedback.textContent="You scored :" + clubScore + "/"+totalRounds;
+   document.getElementById("club-type").style.display="none";
+}

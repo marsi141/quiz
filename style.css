@@ -53,7 +53,7 @@ nav button:hover{
 }
 #hero-content h1{
     font-size: 55px;
-    color: #1e293b
+    color: #1e293b;
     line-height: 1.2;
     
 }
@@ -490,7 +490,9 @@ text-align: center;
 
 #club-ui{
     display: none;
-    padding: 60px;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 60px;
 }
 
 #club-ui-heading{
@@ -542,4 +544,43 @@ display: flex;
 
 #club-game{
     display: none;
+}
+#club-nav{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    
+}
+.club-nav-button{
+    width: 200px;
+    height: 50px;
+    font-size: 1.5em;
+}
+#club-back:hover{
+    cursor: pointer;
+}
+#club-logo{
+    width: 400px;
+    height: 300px;
+
+}
+#club-type{
+    display: none;
+    text-align: center;
+    
+}
+#club-logo-div{
+    text-align: center;
+}
+#club-input, #club-submit{
+    font-size: 1.5em;
+    padding: 10px;
+    border-radius: 10px;
+   
+}
+
+#club-feedback{
+    text-align: center;
+    font-size: 2em;
+
 }
