@@ -391,3 +391,155 @@ button:hover{
 
     display: none;
 }
+#hl-all{
+    display: none;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 60px;
+}
+#hl-nav{
+    
+    display: flex;
+    justify-content: space-between;
+    font-size: 2em;
+    
+}
+#hl-back{
+    padding: 10px;
+    width: 10%;
+    border-radius: 10px;
+}
+#hl-heading{
+    text-align: center;
+    font-size: 1.5em;
+}
+#hl-options{
+
+    padding: 10px;
+    
+   
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    
+    
+}
+#hl-population, #hl-area{
+    width: 10%;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 1.2em;
+    background-color: #ffffff;
+    transition: transform 0.2s ease;
+    color: #6B7280;
+}
+#hl-population:hover, #hl-area:hover{
+    cursor: pointer;
+    background-color: #F3F4F6;
+    color: #111827;
+    transform: translateY(-4px);
+}
+#hl-population.active, #hl-area.active{
+    background-color: #315BDC;
+    border-color: #315BDC;
+    color: white;
+}
+
+
+#hl-game{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+height: 350px;
+font-size: 3em;
+text-align: center;
+}
+#hl-left{
+    border: solid;
+    border-color: #111827;
+    padding: 40px;
+    border-radius: 25px;
+    width: 350px;
+    transition: transform 0.25s ease;
+
+}
+#hl-left:hover{
+    cursor: pointer;
+    transform:translateY(-6px);
+}
+#hl-right{
+    border: solid;
+    border-color: #111827;
+    padding: 40px;
+    border-radius: 25px;
+    width: 350px;
+    transition: transform 0.25s ease;
+}
+#hl-right:hover{
+    cursor: pointer;
+    transform:translateY(-6px);
+}
+#hl-left.correct, #hl-right.correct{
+    background-color: #c8f7c5;
+    border-color: green;
+}
+#hl-left.wrong, #hl-right.wrong{
+    background-color: #f7c5c5;
+    border-color: red;
+}
+
+#club-ui{
+    display: none;
+    padding: 60px;
+}
+
+#club-ui-heading{
+
+    text-align: center;
+   font-size: 1.5em;
+}
+#club-ui-difficulty{
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+.club-ui-difficulty{
+
+padding: 8px 16px;
+    font-size: 1.25em;
+    width: 150px;
+    border-radius: 5px;
+    background-color: #fff;
+    color: black;
+
+}
+
+.club-ui-difficulty:hover{
+    cursor: pointer;
+}
+#club-ui-start{
+display: flex;
+    justify-content: center;
+}
+.club-ui-start{
+    
+    padding: 10px 20px;
+    font-size: 1.5em;
+    width: 200px;
+    border-radius: 15px;
+}
+.club-ui-start:hover{
+    cursor: pointer;
+}
+.club-ui-difficulty.active{
+    background-color: #315BDC;
+    border: #315BDC;
+    color: #fff;
+}
+
+#club-game{
+    display: none;
+}

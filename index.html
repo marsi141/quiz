@@ -170,7 +170,7 @@
         <h5>Play Game</h5>
 
     </div>
-    <div class="card-icon">
+    <div class="card-icon" id="hl-icon">
         📊<br>
         <h2>Higher / Lower</h2>
         <p>Compare countries by population and land area in a fast-paced streak challenge.</p><br>
@@ -200,7 +200,7 @@
         <h4>Select a sport filter tab or click any card below to test your sports IQ</h4>
     </div><br><br><br>
     <div id="sports-main">
-        <div class="sports-option">
+        <div class="sports-option" id="football">
             <h3>Football</h3>
             <p>Test your knowledge on the most popular sports ever</p>
         </div>
@@ -255,6 +255,60 @@
         
     </div>
 </section>
+
+<section id="hl-all">
+    <div id="hl-nav">
+    <button id="hl-back">Back</button>
+   
+    <div id="hl-score">
+        Score
+         </div>
+    </div><br><br><br>
+<div id="hl-heading">
+    <h1>Higher / Lower</h1><br>
+    <h3>Which country has more?</h3>
+</div><br>
+<div id="hl-options">
+    <button id="hl-population">👥 Population</button>
+    <button id="hl-area">🗺️ Land Area</button>
+</div><br>
+<div id="hl-game">
+    <div id="hl-left">
+        India
+    </div>
+    <div id="hl-right">
+        Pakistan
+    </div>
+</div>
+</section>
+
+<section id="club-ui">
+    <div id="club-ui-heading">
+        <h1>Guess the Football Club</h1>
+        <h2>Name the club from its logo</h2>
+    </div>    <br><Br>
+
+    <div id="club-ui-difficulty">
+        <button class="club-ui-difficulty" data-mode="easy"> Easy</button>
+        <button class="club-ui-difficulty" data-mode="hard"> Hard</button>
+        <button class="club-ui-difficulty" data-mode="impossible"> Impossible</button>
+
+    </div><br><br>
+    <div id="club-ui-start">
+        <button class="club-ui-start"> Start</button>
+    </div>
+    <div id="club-game">
+        <div id="club-nav">
+            <button id="club-back">Back</button>
+            <span id="club-round">Round 1/10</span>
+            <span id="club-back">Score : 0</span>
+        </div>
+        <div id="club-logo">
+            <img src="" alt="Club Logo" id="club-logo">
+        </div>
+    </div>
+</section>
     <script src="script.js"></script>
+    
 </body>
 </html>
