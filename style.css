@@ -615,3 +615,48 @@ display: flex;
     cursor: pointer ;
     margin-bottom: 15px;
 }
+
+#anime-rating-ui{
+    display: none;
+    padding-left: 60px;
+    padding-right: 80px;
+}
+
+#anime-rating-nav{
+display: flex;
+    justify-content: space-between;
+    
+   
+}
+#anime-rating-back{
+    padding: 10px;
+    width: 10%;
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+#anime-rating-score{
+    font-size: 1.5em;
+}
+#anime-rating-back:hover{
+    cursor: pointer;
+}
+
+#anime-rating-heading{
+    margin-top: 40px;
+    text-align: center;
+    font-size: 1.25em;
+}
+#anime-rating-game{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+#anime-rating-left,#anime-rating-right{
+    margin-top: 60px;
+    width: 400px;
+    height: 400px;
+    border: solid;
+    border-color: #111827;
+    border-radius: 10px;
+}

@@ -684,3 +684,16 @@ homeBtn.forEach(function(btn){
    document.getElementById("main-content").style.display="";
 });
 });
+
+document.getElementById("media-hl").addEventListener("click", function(){
+
+   document.getElementById("media-all").style.display="none";
+   document.getElementById("anime-rating-ui").style.display="block";
+
+})
+
+document.getElementById("anime-rating-back").addEventListener("click", function(){
+
+   document.getElementById("anime-rating-ui").style.display="none";
+   document.getElementById("media-all").style.display="block";
+})
