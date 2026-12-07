@@ -250,13 +250,13 @@
          const btn=document.createElement("button");
          btn.className="quiz-option";
          btn.textContent=opt;
-         btn.addEventListener("click", () => checkAnswer(btn,opt,current.a));
+         btn.addEventListener("click", () => checkQuizAnswer(btn,opt,current.a));
          optionsEl.appendChild(btn);
       });
 
    }
 
-   function checkAnswer(clickedBtn, chosen, correct){
+   function checkQuizAnswer(clickedBtn, chosen, correct){
 
       if (answered) return;
       answered=true;
@@ -671,4 +671,16 @@ document.getElementById("club-back").addEventListener("click",function(){
    document.getElementById("club-ui").style.display="none";
    document.getElementById("sports-all").style.display="block";
 
+});
+
+const homeBtn=document.querySelectorAll(".home-btn");
+const sectionIds=["science-activities","history-activities","geography-all","sports-all","media-all"]
+
+homeBtn.forEach(function(btn){
+   btn.addEventListener("click", function(){
+   sectionIds.forEach(function(id){
+      document.getElementById(id).style.display="none";
+   });
+   document.getElementById("main-content").style.display="";
+});
 });

@@ -207,13 +207,13 @@ button:hover{
 }
 #history-activities{
     display: none;
-    
+    padding: 60px;
     
 }
 
 #history-all{
     display: flex;
-    padding: 80px;
+    
     justify-content: space-between;
 }
 .history-buttons{
@@ -233,6 +233,7 @@ button:hover{
 
 #history-heading{
     font-size: 1.5em;
+    
 }
 #history-options{
     border-radius: 12px;
@@ -241,10 +242,11 @@ button:hover{
     justify-content: space-between;
     height: 250px;
     font-size: 2rem;
+    margin-top: 40px;
     
 }
 #history-option{
-    padding: 60px;
+    
     display: grid;
     grid-template-columns: repeat(2,1fr);
     gap: 20px;
@@ -352,6 +354,9 @@ button:hover{
     color: #ffffff;
    
 }
+#scienceHeading{
+    text-align: center;
+}
 .quiz-option{
     display: block;
     padding: 10px 15px;
@@ -408,6 +413,10 @@ button:hover{
     padding: 10px;
     width: 10%;
     border-radius: 10px;
+    font-size: 1.1em;
+}
+#hl-back:hover{
+    cursor: pointer ;
 }
 #hl-heading{
     text-align: center;
@@ -597,4 +606,12 @@ display: flex;
 }
 #club-again:hover{
     cursor: pointer;
+}
+.home-btn{
+    padding: 8px 10px;
+    font-size: 2em;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer ;
+    margin-bottom: 15px;
 }
