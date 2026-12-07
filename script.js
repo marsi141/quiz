@@ -622,7 +622,7 @@ function checkClubAnswer(){
       feedback.textContent="Wrong! It was "+currentClub.name;
    }
    scoreEl2.textContent="Score: "+clubScore;
-   setTimeout(nextClubRound,2);
+   setTimeout(nextClubRound,2000);
 }
 
 clubSubmitBtn.addEventListener("click", checkClubAnswer);
@@ -815,6 +815,10 @@ let rightAnime=null;
 
 function loadNewRoundAnime(){
 
+      leftBox.style.border="";
+      rightBox.style.border="";
+      leftBox.style.backgroundColor="";
+      rightBox.style.backgroundColor="";
    const leftIndex=Math.floor(Math.random()*animeList.length);
    leftAnime=animeList[leftIndex];
 
@@ -838,8 +842,12 @@ function checkAnimeGuess(chosenSide){
    let isAnimeCorrect=false;
    if(chosenSide==="left"){
       isAnimeCorrect=leftAnime.rating >= rightAnime.rating;
+      leftBox.style.border=isAnimeCorrect? "4px solid green":"4px solid red";
+      leftBox.style.backgroundColor=isAnimeCorrect? "#abf7b1" : "#ffcccc";
    } else{
       isAnimeCorrect=rightAnime.rating >= leftAnime.rating;
+      rightBox.style.border=isAnimeCorrect? "4px solid green":"4px solid red";
+      rightBox.style.backgroundColor=isAnimeCorrect? "#abf7b1" : "#ffcccc";
    }
 
 
@@ -878,6 +886,8 @@ function resetAnimeGame(){
 
    animeScore=0;
    scoreDisplay.textContent=`Score: ${animeScore}`;
+   leftBox.style.border="";
+   rightBox.style.border="";
    animeFeedback.textContent="";
    leftBox.style.display="block";
    rightBox.style.display="block";
