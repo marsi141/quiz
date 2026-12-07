@@ -690,10 +690,197 @@ document.getElementById("media-hl").addEventListener("click", function(){
    document.getElementById("media-all").style.display="none";
    document.getElementById("anime-rating-ui").style.display="block";
 
-})
+});
 
 document.getElementById("anime-rating-back").addEventListener("click", function(){
 
    document.getElementById("anime-rating-ui").style.display="none";
    document.getElementById("media-all").style.display="block";
-})
+});
+
+
+const animeList = [
+    { name: "Fullmetal Alchemist: Brotherhood", rating: 9.1 },
+    { name: "Frieren: Beyond Journey's End", rating: 9.3 },
+    { name: "Steins;Gate", rating: 9.1 },
+    { name: "Attack on Titan", rating: 9.1 },
+    { name: "Hunter x Hunter (2011)", rating: 9.0 },
+    { name: "One Piece", rating: 9.0 },
+    { name: "Gintama", rating: 9.0 },
+    { name: "Bleach: Thousand-Year Blood War", rating: 9.0 },
+    { name: "Monster", rating: 8.9 },
+    { name: "Death Note", rating: 8.9 },
+    { name: "Vinland Saga", rating: 8.8 },
+    { name: "Kaguya-sama: Love Is War", rating: 8.8 },
+    { name: "Code Geass: Lelouch of the Rebellion", rating: 8.7 },
+    { name: "Cowboy Bebop", rating: 8.7 },
+    { name: "Hajime no Ippo", rating: 8.8 },
+    { name: "Mushishi", rating: 8.7 },
+    { name: "Your Name", rating: 8.8 },
+    { name: "A Silent Voice", rating: 8.9 },
+    { name: "Spirited Away", rating: 8.8 },
+    { name: "Demon Slayer: Kimetsu no Yaiba", rating: 8.6 },
+    { name: "Jujutsu Kaisen", rating: 8.6 },
+    { name: "Mob Psycho 100", rating: 8.5 },
+    { name: "Spy x Family", rating: 8.5 },
+    { name: "Haikyuu!!", rating: 8.5 },
+    { name: "Chainsaw Man", rating: 8.4 },
+    { name: "Violet Evergarden", rating: 8.7 },
+    { name: "Gurren Lagann", rating: 8.6 },
+    { name: "Ping Pong the Animation", rating: 8.6 },
+    { name: "Odd Taxi", rating: 8.7 },
+    { name: "Bocchi the Rock!", rating: 8.8 },
+    { name: "Cyberpunk: Edgerunners", rating: 8.6 },
+    { name: "Made in Abyss", rating: 8.6 },
+    { name: "Clannad: After Story", rating: 8.9 },
+    { name: "Your Lie in April", rating: 8.6 },
+    { name: "March Comes in Like a Lion", rating: 8.9 },
+    { name: "Fruits Basket (2019)", rating: 8.6 },
+    { name: "Nana", rating: 8.5 },
+    { name: "Samurai Champloo", rating: 8.5 },
+    { name: "JoJo's Bizarre Adventure", rating: 8.5 },
+    { name: "One Punch Man", rating: 8.5 },
+    { name: "Neon Genesis Evangelion", rating: 8.4 },
+    { name: "Berserk (1997)", rating: 8.6 },
+    { name: "Great Teacher Onizuka", rating: 8.7 },
+    { name: "Slam Dunk", rating: 8.6 },
+    { name: "Rurouni Kenshin: Trust and Betrayal", rating: 8.7 },
+    { name: "Princess Mononoke", rating: 8.7 },
+    { name: "Howl's Moving Castle", rating: 8.7 },
+    { name: "Grave of the Fireflies", rating: 8.5 },
+    { name: "Akira", rating: 8.2 },
+    { name: "Ghost in the Shell", rating: 8.3 },
+    { name: "Perfect Blue", rating: 8.6 },
+    { name: "Parasyte: The Maxim", rating: 8.3 },
+    { name: "Psycho-Pass", rating: 8.3 },
+    { name: "Fate/Zero", rating: 8.3 },
+    { name: "Fate/stay night: Unlimited Blade Works", rating: 8.2 },
+    { name: "Monogatari Series: Second Season", rating: 8.8 },
+    { name: "Bakemonogatari", rating: 8.3 },
+    { name: "Oregairu", rating: 8.3 },
+    { name: "Rascal Does Not Dream of Bunny Girl Senpai", rating: 8.2 },
+    { name: "Re:Zero - Starting Life in Another World", rating: 8.2 },
+    { name: "KonoSuba", rating: 8.1 },
+    { name: "Mushoku Tensei: Jobless Reincarnation", rating: 8.4 },
+    { name: "That Time I Got Reincarnated as a Slime", rating: 8.1 },
+    { name: "Overlord", rating: 7.9 },
+    { name: "No Game No Life", rating: 8.1 },
+    { name: "Sword Art Online", rating: 7.2 },
+    { name: "The Rising of the Shield Hero", rating: 8.0 },
+    { name: "Naruto: Shippuden", rating: 8.3 },
+    { name: "Naruto", rating: 8.0 },
+    { name: "Bleach", rating: 8.0 },
+    { name: "Dragon Ball Z", rating: 8.2 },
+    { name: "Dragon Ball", rating: 8.0 },
+    { name: "Dragon Ball Super", rating: 7.4 },
+    { name: "My Hero Academia", rating: 7.9 },
+    { name: "Black Clover", rating: 8.1 },
+    { name: "Fairy Tail", rating: 7.6 },
+    { name: "Seven Deadly Sins", rating: 7.6 },
+    { name: "Tokyo Ghoul", rating: 7.8 },
+    { name: "Tokyo Revengers", rating: 7.9 },
+    { name: "Blue Lock", rating: 8.2 },
+    { name: "Kuroko's Basketball", rating: 8.1 },
+    { name: "Assassination Classroom", rating: 8.1 },
+    { name: "Dr. Stone", rating: 8.3 },
+    { name: "The Promised Neverland", rating: 8.5 },
+    { name: "Erased", rating: 8.3 },
+    { name: "91 Days", rating: 7.8 },
+    { name: "Banana Fish", rating: 8.5 },
+    { name: "Yuri!!! on Ice", rating: 7.9 },
+    { name: "Free!", rating: 7.3 },
+    { name: "Horimiya", rating: 8.2 },
+    { name: "Toradora!", rating: 8.1 },
+    { name: "Golden Time", rating: 7.7 },
+    { name: "Angel Beats!", rating: 8.1 },
+    { name: "Anohana: The Flower We Saw That Day", rating: 8.3 },
+    { name: "Plastic Memories", rating: 7.9 },
+    { name: "Violet Evergarden: The Movie", rating: 8.9 },
+    { name: "Demon Slayer: Mugen Train", rating: 8.6 },
+    { name: "Jujutsu Kaisen 0", rating: 8.4 },
+    { name: "Solo Leveling", rating: 8.3 },
+    { name: "Dandadan", rating: 8.5 }
+];
+
+const leftBox=document.getElementById("anime-rating-left");
+const rightBox=document.getElementById("anime-rating-right");
+const scoreDisplay=document.getElementById("anime-rating-score");
+const backBtn=document.getElementById("anime-rating-back");
+
+
+let animeScore=0;
+let leftAnime=null;
+let rightAnime=null;
+
+
+function loadNewRoundAnime(){
+
+   const leftIndex=Math.floor(Math.random()*animeList.length);
+   leftAnime=animeList[leftIndex];
+
+   let rightIndex;
+   do {
+      rightIndex=Math.floor(Math.random()*animeList.length);
+
+   } while (rightIndex === leftIndex);
+   rightAnime=animeList[rightIndex];
+
+
+   leftBox.innerHTML=`<h2> ${leftAnime.name}</h2> <p> Rating: ???</p>`
+   rightBox.innerHTML=`<h2>${rightAnime.name}</h2> <p> Rating: ???</p>`
+}
+
+loadNewRoundAnime();
+
+const animePlayAgain=document.getElementById("anime-rating-again")
+const animeFeedback=document.getElementById("anime-rating-feedback");
+function checkAnimeGuess(chosenSide){
+   let isAnimeCorrect=false;
+   if(chosenSide==="left"){
+      isAnimeCorrect=leftAnime.rating >= rightAnime.rating;
+   } else{
+      isAnimeCorrect=rightAnime.rating >= leftAnime.rating;
+   }
+
+
+
+rightBox.querySelector("p").textContent=`Rating: ${rightAnime.rating}`;
+
+leftBox.querySelector("p").textContent=`Rating: ${leftAnime.rating}`;
+
+if(isAnimeCorrect){
+
+   animeScore++;
+   scoreDisplay.textContent=`Score : ${animeScore}`;
+   setTimeout(loadNewRoundAnime, 1500);
+}
+else{
+   setTimeout(()=>{
+
+      scoreDisplay.textContent="";
+      document.getElementById("anime-rating-again").style.display="inline-block";
+      document.getElementById("anime-rating-left").style.display="none";
+      document.getElementById("anime-rating-right").style.display="none";
+      animeFeedback.textContent=`Game Over! Your score: ${animeScore}`;
+
+     
+      
+
+   }, 1500);
+}
+}
+
+leftBox.addEventListener("click", ()=> checkAnimeGuess("left"));
+rightBox.addEventListener("click", () => checkAnimeGuess("right"));
+
+function resetAnimeGame(){
+
+
+   animeScore=0;
+   scoreDisplay.textContent=`Score: ${animeScore}`;
+   animeFeedback.textContent="";
+   leftBox.style.display="block";
+   rightBox.style.display="block";
+   loadNewRoundAnime();
+}
+animePlayAgain.addEventListener("click", resetAnimeGame);

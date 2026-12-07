@@ -659,4 +659,25 @@ display: flex;
     border: solid;
     border-color: #111827;
     border-radius: 10px;
+    padding: 20px;
+}
+
+#anime-rating-div-again{
+    text-align: center;
+}
+#anime-rating-again{
+    display: none;
+padding: 10px;
+    width: 15%;
+    border-radius: 10px;
+    font-size: 1.1em;
+    margin-top: 30px;
+
+}
+#anime-rating-again:hover{
+    cursor: pointer;
+}
+#anime-rating-feedback{
+    text-align: center;
+    margin-top: 40px;
 }
