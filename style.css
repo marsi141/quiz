@@ -582,5 +582,19 @@ display: flex;
 #club-feedback{
     text-align: center;
     font-size: 2em;
+}
 
+#club-div-again{
+    text-align: center;
+}
+#club-again{
+    display: none;
+    background-color: red;
+    font-size: 1.5em;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+#club-again:hover{
+    cursor: pointer;
 }

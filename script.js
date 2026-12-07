@@ -550,8 +550,8 @@
          let clubList=[];
          const modes={
             easy: {tiers:[1], blur:0},
-            hard: {tiers:[1,2],blur:8},
-            impossible: {tiers:[2,3],blur:12}
+            hard: {tiers:[1,2],blur:15},
+            impossible: {tiers:[2,3],blur:15}
          };
 
          startBtn.addEventListener("click",function(){
@@ -577,6 +577,7 @@
      let round=0;
      let clubScore=0;
      let currentClub=null;
+     let clubTimer=null;
 
      const logoImg = document.getElementById("club-logo");
      const optionsBox=document.getElementById("club-options");
@@ -621,7 +622,7 @@ function checkClubAnswer(){
       feedback.textContent="Wrong! It was "+currentClub.name;
    }
    scoreEl2.textContent="Score: "+clubScore;
-   setTimeout(nextClubRound,2000);
+   setTimeout(nextClubRound,2);
 }
 
 clubSubmitBtn.addEventListener("click", checkClubAnswer);
@@ -638,9 +639,36 @@ function nextClubRound(){
       newClubRound();
    }
 }
-
+const againBtn=document.getElementById("club-again");
 function endClubGame(){
    roundEl.textContent="Game Over!";
    feedback.textContent="You scored :" + clubScore + "/"+totalRounds;
    document.getElementById("club-type").style.display="none";
+   document.getElementById("club-again").style.display="inline-block";
 }
+
+
+againBtn.addEventListener("click", function(){
+
+   clubList=shuffle(clubList);
+   round=0;
+   clubScore=0;
+   scoreEl2.textContent="Score: 0";
+   againBtn.style.display="none";
+   document.getElementById("club-type").style.display="block";
+   newClubRound();
+
+
+});
+document.getElementById("club-back").addEventListener("click",function(){
+   clearTimeout(clubTimer);
+   document.getElementById("club-game").style.display="none";
+   document.getElementById("club-type").style.display="none";
+   againBtn.style.display="none";
+   document.getElementById("club-ui-heading").style.display="block";
+   document.getElementById("club-ui-difficulty").style.display="flex";
+   document.getElementById("club-ui-start").style.display="flex";
+   document.getElementById("club-ui").style.display="none";
+   document.getElementById("sports-all").style.display="block";
+
+});
