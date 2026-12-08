@@ -894,3 +894,15 @@ function resetAnimeGame(){
    loadNewRoundAnime();
 }
 animePlayAgain.addEventListener("click", resetAnimeGame);
+
+
+document.getElementById("technology").addEventListener("click", function(){
+
+   document.getElementById("main-content").style.display="none";
+   document.getElementById("comingSoon").style.display="block";
+});
+
+document.getElementById("technology-home").addEventListener("click", function(){
+   document.getElementById("main-content").style.display="";
+   document.getElementById("comingSoon").style.display="none";
+});

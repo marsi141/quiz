@@ -43,10 +43,10 @@
            
                 <h3 class="options" data-category="Science"> 🧪 Science</h3>
                 
-                <h3 class="options" data-category="History"> 🏛️ History</h3>
+                <h3 class="options" data-category="History" data-status="under-maintainence"> 🏛️ History</h3>
                 <h3 class="options" data-category="Geography"> 🌍 Geography</h3>
             
-                <h3 class="options" data-category="Technology"> 💻 Technology</h3>
+                <h3 class="options" data-category="Technology" data-status="soon" id="technology"> 💻 Technology</h3>
                 <h3 class="options" data-category="Sports"> 🏀 Sports</h3>
                 <h3 class="options" data-category="Media">  Media</h3>
             
@@ -141,10 +141,10 @@
 
     </div>
     <div id="history-option">
-<button class="history-buttons" id="history-options"> 🌐 All Eras</button>
-    <button class="history-buttons" id="history-options"> 🏛️ Ancient Civilizations</button>
-    <button class="history-buttons" id="history-options"> ⚔️ Medieval Empires</button>
-    <button class="history-buttons" id="history-options"> ⚙️ Modern History</button>
+<button class="history-buttons" id="history-options" data-status="under-construction"> 🌐 All Eras</button>
+    <button class="history-buttons" id="history-options" data-status="under-construction"> 🏛️ Ancient Civilizations</button>
+    <button class="history-buttons" id="history-options" data-status="under-construction"> ⚔️ Medieval Empires</button>
+    <button class="history-buttons" id="history-options" data-status="under-construction"> ⚙️ Modern History</button>
 </div>
 </section>
 
@@ -165,7 +165,7 @@
         </div><br><br>
     </div>
     <div id="geography-options">
-    <div class="card-icon">
+    <div class="card-icon" data-status="soon">
         🧭<br>
         <h2>Compass Compass</h2>
         <p>Test your mental map by navigating via blindfold directional clues and distances</p><br>
@@ -180,13 +180,13 @@
 
 
     </div>
-    <div class="card-icon">
+    <div class="card-icon" data-status="soon">
         ⚡<br>
         <h2>Capital Blitz</h2>
         <p>Match countries with their capitals</p><br>
         <h5> Play Game</h5>
     </div>
-    <div class="card-icon">
+    <div class="card-icon" data-status="soon">
         🌊<br>
         <h2>Coastal or Landlocked</h2>
         <p>Check whether nations have direct ocean access or are Landlocked</p><br>
@@ -207,15 +207,15 @@
             <h3>Football</h3>
             <p>Test your knowledge on the most popular sports ever</p>
         </div>
-        <div class="sports-option">
+        <div class="sports-option" data-status="soon">
             <h3>Cricket</h3>
             <p>Test your knowledge on Cricket</p>
         </div>
-        <div class="sports-option">
+        <div class="sports-option" data-status="soon">
             <h3>Basketball</h3>
             <p>Test your knowledge on Basketball</p>
         </div>
-        <div class="sports-option">
+        <div class="sports-option" data-status="soon">
             <h3>F1</h3>
             <p>Test your knowledge on F1</p>
         </div>
@@ -236,17 +236,17 @@
         <h1> Higher/Lower</h1><br>
         <h4>Rating Edition (Anime only)</h4>
     </div>
-    <div class="media-options">
+    <div class="media-options" data-status="soon">
         <h1>Anime Trivia</h1><br>
         <h4>A simple trivia developed covering Anime related questions</h4>
     </div>
-    <div class="media-options">
+    <div class="media-options" data-status="soon">
 
 
         <h1>Anime draft</h1><br>
         <h4>A simple game where u draft characters to make your own team of anime characters</h4>
     </div>
-    <div class="media-options">
+    <div class="media-options" data-status="soon">
         <h1>Guess the anime character</h1><br>
         <h4>A game where your goal is to guess the Anime Character</h4>
     </div>
@@ -344,7 +344,19 @@
     <div id="anime-rating-div-again">
     <button id="anime-rating-again">Play Again</button></div>
 </section>
+
+    <div id="comingSoon">
+        
+        <h1 id="comingSoonHeading">
+
+            This section is Coming Soon!
+        </h1>
+        <button id="technology-home">
+            Home
+        </button>
+    </div>
     <script src="script.js"></script>
+
     
 </body>
 </html>
