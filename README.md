@@ -16,13 +16,11 @@ How to use:
 
 Step 1: Click on any category that is finished or available (only 4 as of now which are Science, Geography, Sports, Media)
 
-![alt text](image.png)
-
 Step 2: Click on the specific game you want to play of a specific section, currently theres one game of each section.
 
 Step 3: Play the game.
 
 
 Screenshot:
-![alt text](image-1.png)
+![alt text](image-2.png)
 
